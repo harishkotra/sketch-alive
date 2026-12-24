@@ -1,0 +1,18 @@
+{
+  "name": "sketchalive",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "assets": "node scripts/copy-ant-builds.mjs",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@desert-ant-labs/shapes": "7.1.1",
+    "matter-js": "0.20.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.1"
+  }
+}

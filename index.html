@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SketchAlive — draw things into existence</title>
+</head>
+<body>
+  <main id="app">
+    <section class="stage" aria-label="SketchAlive canvas">
+      <canvas id="board" width="900" height="620"></canvas>
+      <div id="hint" class="hint">Draw a circle, then tap the mic and say what it is.</div>
+      <div class="transport" role="toolbar" aria-label="Simulation controls">
+        <button id="playBtn" type="button" aria-pressed="true">⏸ Pause</button>
+        <button id="resetBtn" type="button">↺ Reset</button>
+        <button id="undoBtn" type="button">↩ Undo</button>
+        <button id="clearBtn" type="button">Clear</button>
+        <button id="gravityBtn" type="button" aria-pressed="true">Gravity on</button>
+      </div>
+    </section>
+
+    <aside class="rail" aria-label="Voice and scene panel">
+      <header>
+        <h1>Sketch<span>Alive</span></h1>
+        <p>Draw it. Say it. Watch it move.</p>
+        <p class="credit">Built by <a href="https://harishkotra.me" target="_blank" rel="noopener">Harish Kotra</a> · <a href="https://dailybuild.xyz" target="_blank" rel="noopener">Checkout my other builds</a></p>
+      </header>
+
+      <button id="micBtn" class="mic" type="button" aria-pressed="false">
+        <span class="mic-dot" aria-hidden="true"></span>
+        <span id="micLabel">Tap to speak</span>
+      </button>
+      <p id="micState" class="mic-state">Microphone off. Prefer short commands: “This is a planet”, “Make the moon orbit faster”, “Turn off gravity”.</p>
+
+      <form id="typeForm" class="type-form">
+        <input id="typeInput" type="text" autocomplete="off" placeholder="…or type a command, e.g. make the ball bounce" aria-label="Type a command">
+        <button type="submit">Say it</button>
+      </form>
+
+      <div class="templates" aria-label="Starter scenes">
+        <span>Start from</span>
+        <button type="button" data-template="solar">Solar system</button>
+        <button type="button" data-template="playground">Playground</button>
+        <button type="button" data-template="pendulum">Pendulum</button>
+      </div>
+
+      <ul class="chips" aria-label="Model status">
+        <li id="chipShapes">Shapes · loading…</li>
+        <li id="chipVoz">Voz · checking local backend…</li>
+        <li id="chipCmd">Commands · Parser v0 (Schemer is closed beta)</li>
+      </ul>
+
+      <section class="objects" aria-label="Objects">
+        <h2>Objects</h2>
+        <div id="objectList" class="object-list"><p class="empty">Nothing drawn yet.</p></div>
+      </section>
+
+      <section class="log" aria-label="Transcript and interpreted commands">
+        <h2>Heard &amp; understood</h2>
+        <ul id="logList"></ul>
+      </section>
+
+    </aside>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

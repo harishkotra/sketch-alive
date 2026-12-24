@@ -1,0 +1,1 @@
+(function(){self.onmessage=async e=>{let t=null;try{let{module:n,memory:r,sp:i}=e.data;t=await WebAssembly.instantiate(n,{env:{memory:r}}),t.exports.__stack_pointer.value=i,t.exports.ant_par_init(),self.postMessage(`ready`),t.exports.ant_par_worker()}catch(e){t?.exports.ant_par_fail?.(),self.postMessage({error:String(e?.stack??e)})}}})();
