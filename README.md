@@ -1,4 +1,4 @@
-# SketchAlive — Draw Things Into Existence
+# SketchAlive -  Draw Things Into Existence
 
 SketchAlive is a local-first interactive physics whiteboard for a 10-inch
 Meta Portal (and any modern browser). You **draw** rough shapes with a
@@ -17,6 +17,9 @@ shape recognition in the browser on the Portal, speech recognition on the
 machine next to it. The only thing that ever leaves the device is nothing.
 
 ![SketchAlive on the Meta Portal: solar-system scaffold with an orbiting moon](README-solar-system.png)
+
+
+https://github.com/user-attachments/assets/bfb03347-839f-43a2-b036-25cf9d1ae137
 
 > Captured from the Portal itself — star (anchor), planet, and its moon
 > on the dashed orbit guide. Re-capture anytime with
